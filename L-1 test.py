@@ -1,0 +1,7 @@
+print("today is sunday")
+print("hello")
+print(3)
+print(5+3)
+print(5-2)
+print(12*2)
+print(6/2)
